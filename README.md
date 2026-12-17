@@ -1,56 +1,20 @@
+[![Bhagya Mudgal](./banner.svg)](https://bhagya.dev)
+
+I'm CTO at [GastroSmart](https://www.gastro-smart.com). My team builds software for commercial kitchens. When a chef works out the cost of a serving of mashed potatoes, we even account for the weight of the peels.
+
+I also run [Hexleap](https://www.hexleap.com), my product studio. I still write code and review pull requests. Whether I wrote the code or an AI agent did, I want the diff small enough that I can explain every line.
+
+## // Selected work
+
+- **[znift](https://znift.com)** turns a running log of your work into a standup summary.
+- **[dbmux](https://github.com/bhagyamudgal/dbmux)** backs up and restores PostgreSQL databases without all the `pg_dump` flags.
+
+## // GitHub activity
+
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Bhagya Mudgal — Terminal Banner" />
+  <img width="754" src="https://bhagya-mudgal-github-readme-streak-stats.vercel.app/?user=bhagyamudgal&amp;background=191A23&amp;border=44475A&amp;stroke=44475A&amp;ring=C7A6FF&amp;fire=75EFAF&amp;currStreakNum=F8F8F2&amp;currStreakLabel=75EFAF&amp;sideNums=F8F8F2&amp;sideLabels=C7A6FF&amp;dates=C0C1D3&amp;disable_animations=true" alt="Total contributions and current and longest GitHub streaks" />
+  <img src="https://bhagya-mudgal-github-readme-stats.vercel.app/api?username=bhagyamudgal&amp;count_private=true&amp;show_icons=true&amp;hide_rank=true&amp;custom_title=GitHub%20stats&amp;bg_color=191A23&amp;border_color=44475A&amp;title_color=C7A6FF&amp;text_color=F8F8F2&amp;icon_color=75EFAF&amp;disable_animations=true&amp;number_format=long&amp;card_width=375&amp;line_height=24" alt="GitHub stats including commits in the past year, pull requests, issues and stars" />
+  <img src="https://bhagya-mudgal-github-readme-stats.vercel.app/api/top-langs?username=bhagyamudgal&amp;layout=compact&amp;langs_count=8&amp;custom_title=Top%20languages&amp;bg_color=191A23&amp;border_color=44475A&amp;title_color=C7A6FF&amp;text_color=F8F8F2&amp;disable_animations=true&amp;card_width=375" alt="Top programming languages by share of repository code" />
 </p>
 
-```bash
-❯ whoami
-  Bhagya Mudgal — Technical Lead @ GastroSmart
-  Full-stack developer, Web3 builder, clean code advocate
-
-❯ cat stack.json | jq '.current'
-  {
-    "languages"  : ["TypeScript"],
-    "frontend"   : ["Next.js", "React", "Tailwind CSS"],
-    "backend"    : ["Node.js", "Hono", "NestJS"],
-    "blockchain" : ["Solana"],
-    "tools"      : ["Drizzle", "Turborepo", "Docker", "Vercel"]
-  }
-
-❯ ls ~/projects --featured
-  dbmux            → Open-source CLI for PostgreSQL backup/restore
-
-❯ curl -s bhagya.dev/links | jq
-  {
-    "portfolio" : "bhagya.dev",
-    "twitter"   : "@bhagyamudgal",
-    "linkedin"  : "in/bhagyamudgal",
-    "email"     : "hey@bhagya.dev"
-  }
-```
-
-<p>
-  <a href="https://bhagya.dev">bhagya.dev</a> · <a href="https://x.com/bhagyamudgal">X</a> · <a href="https://www.linkedin.com/in/bhagyamudgal/">LinkedIn</a> · <a href="mailto:hey@bhagya.dev">Email</a>
-</p>
-
----
-
-<p>
-  <img src="https://bhagya-mudgal-github-readme-stats.vercel.app/api/top-langs?username=bhagyamudgal&show_icons=true&theme=dracula&locale=en&layout=compact&langs_count=10" alt="Top Languages" />
-</p>
-
-<p>
-  <img src="https://bhagya-mudgal-github-readme-stats.vercel.app/api?username=bhagyamudgal&count_private=true&show_icons=true&theme=dracula&locale=en" alt="GitHub Stats" />
-</p>
-
-<p>
-  <img src="https://bhagya-mudgal-github-readme-streak-stats.vercel.app/?user=bhagyamudgal&theme=dracula" alt="Streak Stats" />
-</p>
-
----
-
-```bash
-$ echo "Thanks for stopping by!"
-```
-
-<span><img src="https://komarev.com/ghpvc/?username=bhagyamudgal&color=bd93f9" alt="Profile Views" /></span>
-<a href="https://github.com/bhagyamudgal?tab=followers"><img src="https://img.shields.io/github/followers/bhagyamudgal?label=Followers&style=social" alt="GitHub Followers" /></a>
+[bhagya.dev](https://bhagya.dev) · [More work](https://bhagya.dev/work) · [X](https://x.com/bhagyamudgal) · [Email](mailto:bhagya@hexleap.com)
